@@ -1,0 +1,126 @@
+# Prior work
+
+Copied from the original project when it was split on 8 Dec 2026, keeping the parts that concern the best-k
+research (the notes on proof methods and on the software are in the companion repository,
+<https://github.com/Neon-Sparks/kt-twin-prime-search>).
+
+Checked on 2026-12-06 with web searches (standard mode). Only sources that actually appeared in the results are
+listed. Descriptions of what each covers come from the search summaries and titles; I did not read the papers in full,
+so the "relation" column is a judgement from that level of detail.
+
+## Searches made
+
+1. Twin primes of the form kn² − 1 and kn² + 1 with a Bateman–Horn constant.
+2. Twin primes n² ± 1 / "k·n²" and near-square twin primes.
+3. Bateman–Horn for pairs of quadratic polynomials and a best multiplier k.
+4. N − 1 / N + 1 primality proofs for kn² ± 1 (the results concern the proving software and are kept in the
+   companion repository).
+5. Quadratic twin primes (n² + 1, n² + 3) and Hardy–Littlewood constants.
+6. Tables of k that maximise prime density of kn² ± 1 (Shanks, Euler polynomial).
+
+## Sources
+
+### Bateman–Horn framework
+
+- Bateman–Horn conjecture: heuristics, history and applications. arXiv:1807.08899.
+  https://arxiv.org/pdf/1807.08899
+  Covers: the conjecture, the constant as a product over primes using the number of roots mod p, history, uses.
+  Relation: the general theory behind our C2(k). It does not treat kn² − 1, kn² + 1 as a pair.
+- Bateman–Horn conjecture (Wikipedia). https://en.wikipedia.org/wiki/Bateman%E2%80%93Horn_conjecture
+  Covers: statement; twin primes as the case x, x + 2. Relation: background only.
+- Bateman–Horn conjecture (Encyclopedia of Mathematics).
+  https://encyclopediaofmath.org/wiki/Bateman–Horn_conjecture
+  Covers: statement. Relation: background only.
+- First Hardy–Littlewood conjecture (Wikipedia). https://en.wikipedia.org/wiki/First_Hardy%E2%80%93Littlewood_conjecture
+  Covers: twin-prime constant C2 ≈ 0.660161815. Relation: the normalisation we start from.
+- Mean value one of prime-pair constants. arXiv:0806.1667. https://ar5iv.labs.arxiv.org/html/0806.1667
+  Covers: prime pairs (p, p^k + 2r), k ≥ 2 (degree, not a multiplier); mean of the adjusted constants is one.
+  Relation: different family (pairs with a prime and a polynomial in it); shows pair constants studied in general.
+- Skolem meets Bateman–Horn. arXiv:2308.01152. https://arxiv.org/pdf/2308.01152
+  Appeared in results for pairs of quadratics. Abstract read on arXiv, 7 Dec 2026 (v3 of 5 Aug 2026; Luca, Maynard,
+  Noubissie, Ouaknine, Worrell): it is about the Skolem Problem for linear recurrences and builds a Universal
+  Skolem Set of lower density at least 1/8, of density 1 under Martin's uniform Bateman–Horn conjecture.
+  Full text (arXiv HTML) searched the same day: twin primes appear only as a special case of Bateman–Horn; the
+  word "quadratic" does not occur. Relation: no overlap (nothing on kn² ± 1 or a best k). One point is useful to
+  us: because the coefficients of its two linear forms grow with the range, it says the usual (fixed-polynomial)
+  conjecture is not enough and assumes Martin's uniform version ("Hypothesis UH", coefficients up to a fixed power
+  of the range). Our own predictions also apply Bateman–Horn with large coefficients: see the paper, Section 2.5.
+- Procounting measures and the Bateman–Horn conjecture. arXiv:2606.29250. https://arxiv.org/pdf/2606.29250
+  Appeared in results. Abstract read on arXiv, 7 Dec 2026 (v2 of 29 Sep 2026; Demangos, Longhi, Saettone; 50
+  pages): a profinite version of the Bateman–Horn conjecture over rings of S-integers, with a new "procounting
+  measure". Full text (arXiv HTML) searched the same day: it works three classical cases as examples (primes in
+  arithmetic progressions, ordinary twin primes x, x + 2, and Landau's x² + 1, with the usual local factors) and has
+  one small numerical experiment on ordinary twin primes (residue classes modulo k!, k ≤ 10, primes to 10⁹).
+  Relation: no overlap (nothing on the pair kn² ± 1, on a best k, or on finding large twins).
+
+### Bounded gaps between primes (context only)
+
+Read on 7 Dec 2026 at the author's request, to see whether anything there helps to find twins.
+
+- Tao, "Polymath8b: Bounded intervals with many primes, after Maynard", blog post of 19 Nov 2013.
+  https://terrytao.wordpress.com/2013/11/19/polymath8b-bounded-intervals-with-many-primes-after-maynard/
+  How far it was read: about a third of the page word for word (the post itself and part of the comments), more
+  only as an automatic summary, and the last part of the comments not at all.
+  Covers: Maynard's method for bounded gaps. H_m is the least length such that infinitely many intervals of that
+  length hold m + 1 primes; at that date H_1 ≤ 600 was proven outright and H_1 ≤ 12 under the Elliott–Halberstam
+  hypothesis. The "sieve" is a proof tool (weights on all numbers), and all the computing is the optimisation of
+  those weights and the search for narrow admissible tuples.
+  Relation: nothing on finding or proving actual primes, on candidate forms, or on constants such as C2(k). It
+  shows that close prime pairs exist without saying where one is. It needs about 50 linked forms to guarantee two
+  primes, so it does not prove that our two forms give infinitely many twins. One shared idea: a set of forms is
+  "admissible" if no prime divides one of them every time, which is the condition of our paper's §2.1.
+- D.H.J. Polymath, "The 'bounded gaps between primes' Polymath project: a retrospective". arXiv:1409.8361 (v1,
+  30 Sep 2014, 19 pages). https://arxiv.org/abs/1409.8361
+  How far it was read: about half word for word (arXiv HTML), the rest as an automatic summary.
+  Covers: an account of how the online collaboration was run, with sections by the participants. No new
+  mathematics. It records the project's final result: infinitely many pairs of primes at most 246 apart.
+  Relation: context only. The paper's Section 1 has one sentence on where the twin prime question stands and
+  cites this retrospective, because it is what was read; the Polymath8b research paper itself was not opened.
+
+### Read and found unrelated
+
+- Chidambaram, Mináč, Nguyen, Tân, "Fekete polynomials of principal Dirichlet characters". arXiv:2307.14896 (v2,
+  11 Dec 2023). https://arxiv.org/abs/2307.14896
+  Read on 7 Dec 2026 at the author's request. How far: the abstract page and the arXiv HTML word for word up to
+  the start of Appendix A; the rest of the appendix and the reference list were not seen.
+  Covers: the polynomials F_n(x) = sum of x^a over a < n prime to n: their cyclotomic factors, the non-cyclotomic
+  part for n = pq, 3p and 5p, irreducibility and Galois groups (checked by computer for n < 10^4).
+  Relation: none. The only x² + 1 in it is the cyclotomic factor Φ_4; there are no prime-pair constants, no choice
+  of a multiplier, and no sieving or primality tests (its tests are for irreducible polynomials).
+
+### Quadratic twin and prime-value results
+
+- Twin primes in quadratic arithmetic progressions. arXiv:1710.07827. https://arxiv.org/pdf/1710.07827
+  Covers: primes p = n² + 1 with p + 2 also prime (the pair n² + 1, n² + 3), per the search summary.
+  Relation: the nearest quadratic twin-type family found; it is a different pair and has no multiplier k.
+- Prime Values of the Euler Polynomial. arXiv:1912.05923. https://arxiv.org/pdf/1912.05923
+  Covers: primes of the form n² + n + 41 and related counting. Relation: single-polynomial prime density, not a twin pair.
+- Primes of the form n² + 1: OEIS A002496. https://oeis.org/A002496
+  Covers: list of primes k² + 1 with pointers to Bateman–Horn; density constant about 1.3728.
+  Relation: the k = 1 case for a single polynomial (Q alone), not a twin pair.
+- Wolf, data on primes m² + 1 up to 10²⁰, arXiv:0803.1456. https://arxiv.org/pdf/0803.1456
+  Covers: computed counts of primes m² + 1 compared with the conjectured counts. Relation: a check of the single-polynomial heuristic.
+- Shanks, on numbers of the form n⁴ + 1, Math. Comp. 15 (1961). https://www.ams.org/mcom/1961-15-074/S0025-5718-1961-0120184-6/
+  Covers: Shanks' work on Hardy–Littlewood counts for polynomial values (title and snippet only).
+  Relation: early computational testing of such constants for a single polynomial.
+
+### Twin prime records
+
+- Twin Prime Search (Wikipedia). https://en.wikipedia.org/wiki/Twin_Prime_Search
+  Covers: search for twin primes of the form k·2ⁿ ± 1. Relation: context; the form the companion software searches.
+- Twin Primes, The Prime Pages top 20. https://t5k.org/top20/page.php?id=1
+  Covers: the largest known twin primes. Read again on 8 Dec 2026: several are of the form k·2ⁿ ± 1, but not
+  all (an earlier note here said all). Relation: context for size.
+
+## What was not found
+
+- No source with the Bateman–Horn constant for the pair kn² − 1, kn² + 1 (the formula in the paper, Section 2, is our own derivation from the general theory).
+- No search or table of the best multiplier k for twin primes kn² ± 1, by number of digits or otherwise.
+- Searches are limited: standard web search only, no library access, and I did not read the papers in full.
+
+## Does a search like this exist?
+
+None was found. The searches turned up the general Bateman–Horn theory, twin-prime records,
+single-polynomial work on n² + 1, one paper on the pair n² + 1, n² + 3, and the standard N ± 1 proof criteria, but
+nothing that ranks multipliers k for the pair kn² − 1, kn² + 1, and no table by digits of k. This is the result of a
+limited web search, not proof that no such work exists.

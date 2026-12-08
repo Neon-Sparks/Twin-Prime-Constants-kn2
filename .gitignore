@@ -1,0 +1,10 @@
+__pycache__/
+*.tmp
+~$*
+results/primes_to_*.npy
+results/STOP
+results/PAUSE
+results/RUNNING
+results/checkpoint_*.json
+results/progress.json
+.claude/
