@@ -26,7 +26,8 @@ The best score rises from about 1.7 (k = 3) to about 27 for 75-digit k.
 
 ## How we checked it
 
-- A second program, written separately, found the same winners for 1 to 7 digits.
+- A second program, with different limits and its own test for repeated factors, found the same winners for 1 to
+  7 digits.
 - Every winning k was fully factorised, to prove that it has no repeated prime factor. Repeated factors give a
   misleadingly high score; we explain why and test it.
 - The scores were computed in two further ways: as closed-form values and as guaranteed ranges. Both rely on
@@ -44,8 +45,8 @@ whatever the k. That measurement was made with the companion program, which find
 ## How we kept ourselves honest
 
 Before every test we wrote down what we expected and what would count as a pass, and afterwards what happened,
-including the misses: the main search took longer than predicted, and two accuracy estimates were too optimistic
-(inside their pass marks). Only measured results are reported as results.
+including the misses: the main search and one smaller timing took longer than predicted, and two accuracy
+estimates were too optimistic (inside their pass marks). Only measured results are reported as results.
 
 ## What is not claimed
 

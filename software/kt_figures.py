@@ -66,7 +66,7 @@ def best_c2(best, figdir):
     fig, ax = plt.subplots(figsize=(10, 6), dpi=130)
     ax.plot(ds, c2, color=BLUE, lw=1.2, alpha=0.6, zorder=2)
     ax.scatter([d for d, f in zip(ds, full) if f], [c for c, f in zip(c2, full) if f], s=34, color=BLUE, zorder=4,
-               label="every k scored (complete search of that size)")
+               label="every k of that size scored in a first pass")
     ax.scatter([d for d, f in zip(ds, full) if not f], [c for c, f in zip(c2, full) if not f], s=34,
                facecolor="white", edgecolor=BLUE, lw=1.4, zorder=4, label="best found by search in the time given")
     ax.axhline(1, color="#999999", lw=0.8, ls=":")

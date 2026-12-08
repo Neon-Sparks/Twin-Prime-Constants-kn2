@@ -1,4 +1,4 @@
-"""T7: results table and figures on a small fixture. Plain asserts; run as a script:  python tests/test_record.py
+"""Table test (not one of T1-T7 of TESTS.md): results table and figures on a small fixture. Plain asserts; run as a script:  python tests/test_record.py
 Fixture: tests/fixtures/kt_digits_small.json is 6 sizes from a scratch search run (tag renamed "fixture") plus a
 second, made-up run "fixture2" and made-up twin counts for sizes 2 to 4 (fixture data only, not results).
 The programs are run into a temporary folder: kt_record.json/.md with exactly 13 columns, no README change, and the
@@ -136,7 +136,7 @@ def main():
                            text=True)
         assert "0 sizes" in r.stdout, r.stdout
     assert (ROOT / "README.md").read_bytes() == readme_before, "README changed by a fixture run"
-    print("T7 PASS")
+    print("RECORD PASS")
 
 
 if __name__ == "__main__":

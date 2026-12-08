@@ -490,7 +490,7 @@ def main():
     else:
         sys.exit("no free port between 8800 and 8809")
     url = f"http://127.0.0.1:{port}/"
-    print(f"Twin generator control panel: {url}  (Ctrl+C to quit)", flush=True)
+    print(f"Best-k search control page: {url}  (Ctrl+C to quit)", flush=True)
     if "--no-browser" not in a:
         threading.Timer(0.8, lambda: webbrowser.open(url)).start()
     try:

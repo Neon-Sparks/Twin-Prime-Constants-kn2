@@ -1,4 +1,4 @@
-"""T8: control panel. Plain asserts; run as a script:  python tests/test_panel.py
+"""Control page test (not one of T1-T7 of TESTS.md). Plain asserts; run as a script:  python tests/test_panel.py
 Starts panel/server.py on a spare port with a scratch results folder (never the project's results/)."""
 import http.client
 import json

@@ -167,7 +167,7 @@ def write(best, runs, results):
              "C2 = (1/4) x product over all primes p below 10^8 (p = 2 included) of (1 - w/p)/(1 - 1/p)^2, w = number "
              "of n mod p with p | P(n) Q(n) (normalised so that two random odd numbers = 1). C(P), C(Q): the single constants. Best over all runs "
              f"({', '.join(runs) or 'none'}); test runs are left out.", "",
-             "Method: 'every k' = every k of that size was scored (complete); 'sweep' and 'forced' = the best found "
+             "Method: 'every k' = every k of that size was scored (a complete first pass; a shortlist is then refined); 'sweep' and 'forced' = the best found "
              "by search in the time given. Seconds and candidates are those of the run named.", "",
              "Verification: exact = C2 from class numbers (PARI), conditional on GRH; interval = proven range "
              "conditional on RH (both labelled 'conditional' in the table); count = counted twin values against the prediction, z = (counted - predicted) / "
@@ -186,8 +186,9 @@ def readme(best):
     if START not in text or END not in text:
         text = text.rstrip("\r\n") + (f"{nl}{nl}## Results{nl}{nl}Best squarefree k at each size (full table: "
                                         f"`results/kt_record.md`).{nl}{nl}{START}{nl}{END}{nl}")
-    legend = ("Exact and interval values are conditional: exact on GRH, interval on RH. 'every k' = complete search "
-              "of that size; 'sweep' / 'forced' = best found in the time given.")
+    legend = ("Exact and interval values are conditional: exact (the closed-form value) on GRH, interval on RH. "
+              "'every k' = every k of that size was scored in a first pass and a shortlist refined; "
+              "'sweep' / 'forced' = best found in the time given.")
     a, z = text.index(START), text.index(END)
     text = text[:a] + START + nl + legend + nl + nl + nl.join(rows) + nl + text[z:]
     _atomic_write(README, text)

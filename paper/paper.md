@@ -139,8 +139,8 @@ count is
 - an even k doubles C2 against an odd k;
 - at p ≡ 1 (mod 4) the best classes of k are 0 and the (p − 1)/2 non-residues.
 
-So the best k have the shape 2 · (small primes ≡ 3 mod 4) · cofactor, with the cofactor a non-residue modulo many
-primes ≡ 1 (mod 4). How many primes ≡ 3 (mod 4) to put into k (each costs digits) is the main design choice of the
+So the best k have the shape 2 · (small primes ≡ 3 mod 4) · cofactor, chosen so that k is a non-residue (or 0)
+modulo many primes ≡ 1 (mod 4). How many primes ≡ 3 (mod 4) to put into k (each costs digits) is the main design choice of the
 search.
 
 ### 2.3 Why squarefree k only (square multipliers, T7)
@@ -154,7 +154,7 @@ factors; the search ranks squarefree k only.
 Test T7 (`software/t7_square.py`, `results/t7_square.json`) counted twin values below the same X for five pairs
 (m, k = a²m), with m the best k of 1 to 5 digits:
 
-| a | m | k = a²m | count for m | count for k | k/m | w_m(p) at p \| a | C2(k)/C2(m) |
+| a | m | k = a²m | count for m | count for k | count k / count m | w_m(p) at p \| a | C2(k)/C2(m) |
 |---|---|---|---|---|---|---|---|
 | 2 | 3 | 12 | 17,284 | 17,284 | 1.000 | w(2) = 1 = p − 1 | 2.0000 |
 | 3 | 78 | 702 | 30,691 | 10,397 | 0.339 | w(3) = 0 (3 \| m) | 1.0000 |
@@ -180,7 +180,8 @@ Two parts of such a value are still products cut off at a limit:
 
 - the correcting product over odd p ∤ k of (1 − χ(p)/(p − 1))/(1 − χ(p)/p), taken to 10^7; it converges like
   Σ 1/p², and the code's documentation puts the part left out below 10⁻⁸;
-- R, taken to 10^8. Every factor of R is at most 1 and at least 1 − 4/(p − 2)², so the true R lies between
+- R, taken to 10^8. Every factor of R at an odd prime p is at most 1 and at least 1 − 4/(p − 2)², so the true R
+  lies between
   R(10^8)·exp(−4/(10^8 − 4)) and R(10^8): the cut-off costs at most 4·10⁻⁸ relative.
 
 So these values are closed-form in their slowly converging part and correct to about seven significant digits; the
@@ -207,10 +208,12 @@ Three things should be kept apart.
    the largest C2" is a well-defined question. What is conditional is our *knowledge of the value*: the plain
    product to 10^8 is a numerical approximation, the closed-form value assumes GRH, the interval assumes RH.
 2. **C2(k) as a predictor of twins.** That is the Bateman–Horn conjecture. It is stated for fixed polynomials and
-   n → ∞. Here it is used for k of up to 75 digits and n < 10^5, where the coefficient k is far larger than any
-   power of the range of n. A version of the conjecture that is uniform in the coefficients would be needed to
-   cover this, and no proven or standard statement of that kind is being claimed. The counts of Section 3.3 are
-   the evidence that the prediction works at these sizes; they are evidence, not proof.
+   n → ∞. Here it is used for k of up to 75 digits and n < 10^5, where the coefficient k is as large as the 15th
+   power of the range of n. The fixed-polynomial form of the conjecture says nothing about such a case. Versions
+   that are uniform in the coefficients exist as hypotheses, with coefficients up to a fixed power of the range
+   (the one quoted in [10]); how accurate such a version is at a power as high as 15 is not known to us, and we
+   claim nothing from it. The counts of Section 3.3 are the evidence that the prediction works at these sizes;
+   they are evidence, not proof.
 3. **The ranking.** The table ranks k by the product to 10^8. For 1 to 36 digits the closed-form values (GRH) give
    the same winner and the same top five at every size (Section 3.3).
 
@@ -221,27 +224,35 @@ Three things should be kept apart.
 ### 3.1 Methods
 
 A candidate k is scored by Σ log((1 − w(p)/p)/(1 − 1/p)²) over the primes below a first-pass limit (3,000 in run 1)
-on the graphics card. The best are then refined in three steps: the best 20,000 to the primes below 10^6, the best
-400 of those to 10^7, and the best 40 squarefree ones to 10^8 (`software/kt_gpu.py`, `software/kt_digits.py`).
-Three search methods were used.
+on the graphics card, and the best by that score are refined in steps: to the primes below 10^6, the best 400 of
+those to 10^7, and the best 40 squarefree ones to 10^8 (`software/kt_gpu.py`, `software/kt_digits.py`). Two
+kinds of search were used.
 
-- **Every k (1 to 11 digits).** Every k of d digits is scored in the first pass; k with a square factor p², p ≤ 251,
-  are skipped on the card, and the winners are checked by full factorisation. The measured rate of 5.1·10^8 k per
-  second (T2) made all of 12 digits about 30 minutes, so the limit of this method was set to 11 digits (T3: 10
-  digits took 46 s, 11 digits 199 s).
-- **Sweep.** Every k below a bound that lies in a best class at each listed prime, with nothing forced beyond 2.
-- **Forced progressions.** k = k₀ + L·t with forced classes (0 at 2 and at a chosen number j of primes ≡ 3 mod 4,
-  non-residues at some primes ≡ 1 mod 4), paired by the Chinese remainder theorem and sieved on the card at
-  4.8 to 5.4·10^11 pairings per second (T2). Each size tries several values of j within its time; j is 0 or 1 at
-  12 to 16 digits and grows to 17 at 75 digits.
+- **Every k (1 to 11 digits).** Every k of d digits is scored in the first pass, and the best 20,000 go on to the
+  refinement. k with a square factor p², p ≤ 251, are skipped on the card, and the winners are checked by full
+  factorisation. The measured rate of 5.1·10^8 k per second (T2) made all of 12 digits about 30 minutes, so the
+  limit of this method was set to 11 digits (T3: 10 digits took 46 s, 11 digits 199 s).
+- **Progressions with forced classes (12 to 75 digits).** k = k₀ + L·t, where 2 and the first j primes ≡ 3 (mod 4)
+  divide k exactly once, some primes ≡ 1 (mod 4) are forced to non-residue classes, and t is found on the card by
+  pairing residues with the Chinese remainder theorem and sieving over further primes ≡ 1 (mod 4), at 4.8 to
+  5.4·10^11 pairings per second (T2). Each combination of forced classes is one progression. A size tries several
+  *configurations*, that is, several values of j around an estimate of the best one: j from 0 to 5 at 12 digits,
+  rising to 17, 18 and 19 at 75 digits (the winners have j = 1 at 12 digits and j = 19 at 75). The best 1,000 k by
+  first-pass score are kept for the refinement.
+
+A configuration is called a **sweep** when every combination of its forced classes was searched, and **forced**
+when only part of the combinations fitted into the time. The method column of the tables describes the whole
+size: "sweep" when every configuration of the size was a sweep (15 and 17 digits), otherwise "forced". At 12, 13,
+14 and 16 digits the size is labelled "forced" although the winner came from one of its sweep configurations.
+The `coverage` field of each size in `results/kt_digits.json` says in words exactly what was searched.
 
 **How complete the "every k" sizes are.** Every squarefree k of the size is scored, but the ranking is done in
 steps: the first pass uses the primes below 3,000 only, and only the best 20,000 by that score go on. A k that
 ranks below 20,000 in the first pass and would have won after refinement is not excluded by a proof; the margin
 between the 20,000th first-pass score and the winner was not recorded. So "every k" means a complete first-pass
-scoring, not a proof that the winner has the largest C2 of its size. Two checks support the winners: an
-independent program with different limits finds the same winners for 1 to 7 digits (T4), and the closed-form
-values keep the order of the top five at every size (Section 3.3).
+scoring, not a proof that the winner has the largest C2 of its size. Two checks support the winners: a second
+program with different limits and its own squarefree test finds the same winners for 1 to 7 digits (T4), and the
+closed-form values keep the order of the top five at every size (Section 3.3).
 
 Every size above 11 digits had a budget of 2 minutes, and only even k were searched from 12 digits. The work of a
 size is fixed in pairings, not in wall time, so a stopped and resumed run gives the same record (T3). Run 1
@@ -264,7 +275,8 @@ predicted in T6), and the winners carry most small primes ≡ 3 (mod 4): at 75 d
 A condensed table follows; the full 75-row table is in [Appendix A](#appendix-a-the-full-table) and in
 `results/kt_record.md` (with factorisations, seconds, candidates and seed).
 
-*Table 1. Best k at selected sizes (all 75 in Appendix A). C2 is the product to 10^8. In the last column "exact" is
+*Table 1. Best k at selected sizes (all 75 in Appendix A). C2 is the product to 10^8. The method column describes
+the whole size (Section 3.1). In the last column "exact" is
 the closed-form value of Section 2.4, conditional on GRH; the interval is conditional on RH; z compares counted
 twin values with the prediction.*
 
@@ -305,7 +317,7 @@ Each test was written into `TESTS.md` with its pass mark and a prediction before
 | T1 | closed form for w(p) against direct counts (all k mod p, p < 200); C2 = C(P)·C(Q)·R to 10⁻¹²; Shanks' constant for k = 1 | PASS (13 checks) |
 | T2 | graphics-card engine against plain Python on four layouts, square guard counts, C2 to 6.0·10⁻¹⁵ relative | PASS |
 | T3 | size driver; stop and resume give identical records; limit of "every k" set from timing | PASS, limit 11 digits |
-| T4 | independent processor search (`check_small.py`, own squarefree test) of every squarefree k of 1 to 7 digits | PASS: `ALL 7 AGREE` |
+| T4 | a second, separate search on the processor (`check_small.py`: own squarefree test and limits; it shares the local-factor tables of `kt_math.py`) of every squarefree k of 1 to 7 digits | PASS: `ALL 7 AGREE` |
 | T5 | closed-form values (GRH) against the product; RH intervals contain the closed-form values and every best value | PASS (i) to (iv): 0 outside for all 75 sizes |
 | T6 | run 1: every winner has exactly d digits and is squarefree; C2 to 10^6, 10^7, 10^8 agree within 0.2% | PASS: all 75 fully factored, "proven"; agreement within 0.083% |
 | T7 | square multipliers never give more twins (Section 2.3) | PASS in all 5 pairs |
@@ -326,11 +338,14 @@ Further checks of run 1:
 *Figure 3. Top: twin values counted (n < 10^5, both kn² − 1 and kn² + 1 prime) against the prediction from C2 for
 the best k of each size. Bottom: z = (counted − predicted)/√predicted; dotted lines at ±3.*
 
-**Predictions missed.** Three, all reported in `TESTS.md`:
+**Predictions missed.** Four, all reported in `TESTS.md`:
 
 - T6: run 1 took 3.41 h against the predicted 2.5 to 3 h. Sizes 45, 50, 70 and 73 took 491, 940, 962 and 508 s
   instead of about 2 to 3 minutes. The overrun sits in one sieve step with the largest filter tables (1,278 to
   1,393 MB), so a memory limit on the card is the likely cause; it has not been confirmed by a timing test.
+- T3: scoring every k of 10 digits took 46 s against the predicted 20 s. The scoring itself took about 18 s; the
+  refinement of the best 20,000 (about 28 s) had been left out of the prediction. 11 digits took 199 s against
+  about 3 minutes.
 - T5 (i): the product to 10^8 differed from the closed form by up to 7.75·10⁻⁵, a few times the predicted 10⁻⁵.
 - T1: Shanks' constant came out within 1.2·10⁻⁵ at limit 10^7, ten times the predicted 10⁻⁶ (inside the pass mark
   of 10⁻³).
@@ -347,8 +362,9 @@ The reason for asking the question was practical: a k with a high C2 should give
 a specific sense, and the difference matters for anyone who wants to find large twins.
 
 **The argument.** Before a candidate is tested for primality, a sieve removes every candidate that has a small
-prime factor. By Mertens' theorem, a number N that survives a sieve to depth B is prime with probability about
-e^γ·ln B / ln N (γ is Euler's constant), whatever its form, once B is past the primes where the form is special.
+prime factor. A standard heuristic, based on Mertens' theorem, says that a number N that survives a sieve to depth
+B is prime with probability about e^γ·ln B / ln N (γ is Euler's constant), whatever its form, once B is past the
+primes where the form is special.
 For a pair, two roughly independent sides give an expected number of tests per twin of about
 
 ```math
@@ -419,7 +435,8 @@ graphics card (the CUDA kernels are compiled at run time). `software/check_small
 
 ```
 python software/kt_digits.py run 1 75 2 --seed 0 --tag run1   # run 1 (3.41 h on the RTX 4070)
-python software/check_small.py 7 --tag run1                   # T4, independent search
+python software/kt_digits.py count                            # direct counts of twin values (the z values, Figure 3)
+python software/check_small.py 7 --tag run1                   # T4, the second, separate search
 python software/kt_verify.py interval                         # T5 (iv): RH intervals
 python software/kt_verify.py finalists 36                     # closed-form values (GRH) of the finalists
 python software/kt_verify.py factor                           # squarefree proofs
@@ -445,8 +462,9 @@ the timings will differ.
 ## 7. References
 
 How far each source was read is recorded in `research/prior_work.md`. In short: [8] was used directly (its formula
-is implemented and its published table is reproduced by the code's self-check); [9] was read in about half; of the
-others, only titles, abstracts or search summaries were seen, and they are cited for context, not for a specific
+is implemented and its published table is reproduced by the code's self-check); [9] was read in about half; for
+[10] the abstract was read and the full text searched; of the others, only titles, abstracts or search summaries
+were seen, and they are cited for context, not for a specific
 statement. Replacing the secondary sources in [2] and [6] by the primary papers is still to be done.
 
 1. Bateman–Horn conjecture: heuristics, history and applications. arXiv:1807.08899.
@@ -470,8 +488,8 @@ Software used: PARI (`quadclassunit`, `factor`, `isprime`) through cypari; gmpy2
 ## Appendix A: the full table
 
 Best squarefree k found for each number of digits, run 1 (`results/kt_record.md`). C2, C(P), C(Q) are products to 10^8.
-Every k is proven squarefree by full factorisation. "every k" = complete search of that size; "sweep" and "forced" =
-best found in the time given. Verification: exact = the closed-form value of Section 2.4, from class numbers, **conditional on GRH** (1–36 digits);
+Every k is proven squarefree by full factorisation. "every k" = every k of that size was scored in the first pass
+(not a proof of the best k, Section 3.1); "sweep" and "forced" = best found in the time given. Verification: exact = the closed-form value of Section 2.4, from class numbers, **conditional on GRH** (1–36 digits);
 interval = proven range, **conditional on RH**; count z = (counted − predicted)/√predicted for n < 10^5.
 
 | digits | best k | C2 | C(P) | C(Q) | method | exact C2 (GRH) | interval for C2 (RH) | count z |

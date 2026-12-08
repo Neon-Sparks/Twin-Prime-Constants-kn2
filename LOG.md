@@ -60,7 +60,8 @@ repository, renamed).
 - Changed on the way: (1) `software/kt_verify.py`: a remark in its opening comment that the Riemann hypothesis
   for these L-functions was "reported proven" was removed, because no source for it could be found on 8 Dec
   2026; the label "conditional on RH" stands on its own. Comment only, no code. (2) Three logs named the old
-  working folder in their last line; the folder name was cut to `results/...`. (3) `research/prior_work.md`
+  working folder in their last line; the folder name was cut to `results/...`, and the folder part of one
+  warning line in `logs/run1_interval.log` was cut to `site-packages\...`. (3) `research/prior_work.md`
   keeps the parts that concern this research; a line that said all record twins have the form k·2^n ± 1 was
   corrected (not all do).
 - Written again from the records: the paper (`paper/paper.md`), its summary and the README. The paper now says
@@ -68,4 +69,35 @@ repository, renamed).
   of the cut-off errors, says plainly that a complete first-pass scoring is not a proof of the best k, and
   separates what is conjecture from what is not (its Section 2.5). No number in the table changed.
 - The tests were run again in the new folder, and the paper and the repository were audited by a separate
-  reviewer before publication; both are recorded below.
+  reviewer before publication; both are recorded in the next entry.
+
+## 2026-12-08: audit before publication, and what it changed
+
+A separate reviewer (an AI model in its own session, read-only, with the records in front of it) audited the
+paper, the summary, the README and the contents of the repository. It checked the numbers against the result
+files and `TESTS.md`, the mathematics of the paper's Section 2 step by step, the description of the search
+against `software/kt_digits.py`, and the repository for leftovers of the proving software and for personal
+details. It did not run anything, did not look at the figures, and did not re-check the 75-row tables (those
+were copied by script). It reported 4 errors, 8 weaker points and 9 minor ones. All 4 errors and all 8 weaker
+points were confirmed against the records and fixed:
+
+- The description of the search methods was wrong, and the first-release paper had the same error. A "sweep"
+  is a configuration whose every combination of forced classes was searched, not a search with nothing forced;
+  and the number j of forced primes runs from 0-5 at 12 digits to 17-19 at 75 digits (the paper had said 0 or 1
+  at 12-16 digits and 17 at 75, a sentence from before the search was changed). Section 3.1 was written again
+  from `results/kt_digits.json` and the code. It now also says that the refinement keeps 1,000 k at 12-75
+  digits (20,000 only where every k is scored), and that the method column describes the whole size.
+- A fourth missed prediction was added (T3: every k of 10 digits took 46 s against a predicted 20 s).
+- Section 2.5 had said that k is larger than any power of the range of n. It is not: 10^75 is the 15th power
+  of 10^5. The text now says so and cites the uniform hypothesis as what it is.
+- "Every factor of R is at most 1" holds at odd primes only (at 2 the factor is 2 for odd k); the bound on
+  the cut-off uses odd primes only and stands. Corrected in the paper and in the comment of `kt_verify.py`.
+- The legends written by `software/kt_record.py` no longer call the every-k sizes a "complete search"; the
+  same words were changed in the README table and in `results/kt_record.md`. No number changed.
+- The `count` command was added to the lists of commands; a note on the part of `tests/test_verify.py` that
+  is skipped without a scratch run was added; the prior-work notes gained an entry for te Riele and Williams;
+  "independent program" became "a second, separate program" (it shares `kt_math.py`'s tables); the first
+  lines of two test files, which carried test numbers that clash with `TESTS.md`, were renamed.
+- Of the minor points, six were fixed (wording, one table heading, one leftover name on the control page).
+  Left as they are: the entry of 6 Dec above is an unchanged copy; the web addresses carry the name of the
+  GitHub account, which they need.

@@ -42,7 +42,7 @@ conjecture itself is unproven.
 Best squarefree k found at each size, from run 1 (C2, C(P), C(Q) are products over the primes below 10^8).
 
 <!-- table:start -->
-Exact and interval values are conditional: exact on GRH, interval on RH. 'every k' = complete search of that size; 'sweep' / 'forced' = best found in the time given.
+Exact and interval values are conditional: exact (the closed-form value) on GRH, interval on RH. 'every k' = every k of that size was scored in a first pass and a shortlist refined; 'sweep' / 'forced' = best found in the time given.
 
 | digits | best k | C2 | C(P) | C(Q) | squarefree status | method | run | verification |
 |---|---|---|---|---|---|---|---|---|
@@ -133,7 +133,8 @@ pip install -r requirements.txt
 
 python software/kt_digits.py run 1 75 2 --seed 0 --tag run1   # the search: sizes 1 to 75, 2 minutes a size (3.4 h on an RTX 4070)
 python software/kt_digits.py run 1 5 1 --cpu --tag test_try   # a small search without a graphics card (tags starting "test" stay out of the table)
-python software/check_small.py 7 --tag run1                   # independent search of 1 to 7 digits (processor only)
+python software/kt_digits.py count                            # count the twin values of every best k, n < 100,000
+python software/check_small.py 7 --tag run1                   # a second, separate search of 1 to 7 digits (processor only)
 python software/kt_verify.py factor                           # factorise every best k (squarefree proofs)
 python software/kt_verify.py finalists 36                     # closed-form values (conditional on GRH)
 python software/kt_verify.py interval                         # proven intervals (conditional on RH)
@@ -150,7 +151,7 @@ Results go to `results/`. A search with the same seed and settings repeats the s
 | `software/kt_gpu.py` | the search on the graphics card |
 | `software/kt_digits.py` | runs one size after another, with checkpoints and resume |
 | `software/kt_cpu.py` | scorer for small sizes without a graphics card |
-| `software/check_small.py` | an independent small search, used as a check |
+| `software/check_small.py` | a second, separate small search, used as a check |
 | `software/certify.py` | closed-form values from class numbers (PARI; conditional on GRH) |
 | `software/bach_bound.py` | proven range for log L(1, χ) (te Riele and Williams; conditional on RH) |
 | `software/kt_verify.py` | closed-form values, intervals and factorisations for the best k |
@@ -164,7 +165,9 @@ Results go to `results/`. A search with the same seed and settings repeats the s
 python tests/test_cpu.py       # maths, search engine in plain Python, size driver (processor only)
 python tests/test_record.py    # the table builder
 python tests/test_panel.py     # the control page
-python tests/test_verify.py    # closed-form values and intervals (needs PARI and a graphics card; about 13 minutes)
+python tests/test_verify.py    # closed-form values and intervals (needs PARI and a graphics card; about 13 minutes).
+                               # Its last part, the three kt_verify commands on a scratch run, is skipped unless
+                               # the environment variable T5_RESULTS names a folder holding such a run.
 python tests/test_resume.py    # stop and resume give the same record (needs a graphics card)
 ```
 

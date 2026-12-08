@@ -2,7 +2,7 @@
 
 C2 = (1/4) x product over all primes p below 10^8 (p = 2 included) of (1 - w/p)/(1 - 1/p)^2, w = number of n mod p with p | P(n) Q(n) (normalised so that two random odd numbers = 1). C(P), C(Q): the single constants. Best over all runs (run1); test runs are left out.
 
-Method: 'every k' = every k of that size was scored (complete); 'sweep' and 'forced' = the best found by search in the time given. Seconds and candidates are those of the run named.
+Method: 'every k' = every k of that size was scored (a complete first pass; a shortlist is then refined); 'sweep' and 'forced' = the best found by search in the time given. Seconds and candidates are those of the run named.
 
 Verification: exact = C2 from class numbers (PARI), conditional on GRH; interval = proven range conditional on RH (both labelled 'conditional' in the table); count = counted twin values against the prediction, z = (counted - predicted) / sqrt(predicted).
 

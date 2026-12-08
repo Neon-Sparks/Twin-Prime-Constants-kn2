@@ -53,6 +53,15 @@ so the "relation" column is a judgement from that level of detail.
   one small numerical experiment on ordinary twin primes (residue classes modulo k!, k ≤ 10, primes to 10⁹).
   Relation: no overlap (nothing on the pair kn² ± 1, on a best k, or on finding large twins).
 
+### Bounds on L(1, χ) (used by the software)
+
+- H. te Riele and H. C. Williams, New computations concerning the Cohen–Lenstra heuristics, Experimental
+  Mathematics 12 (2003) 99–113.
+  How it was used: formula (3-2) of its Section 3 ("A modification of Bach's result") is implemented in
+  `software/bach_bound.py`, and the code's self-check reproduces the paper's published table to 4 decimals
+  (test T5 ii). How much of the rest of the paper was read is not recorded.
+  Relation: the source of the proven intervals (conditional on RH) for C(P), C(Q) and C2.
+
 ### Bounded gaps between primes (context only)
 
 Read on 7 Dec 2026 at the author's request, to see whether anything there helps to find twins.

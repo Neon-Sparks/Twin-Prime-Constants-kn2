@@ -3,7 +3,7 @@
     C2(k) = C(P) C(Q) R,   P = k n^2 - 1 (chi_{4k}, real field Q(sqrt k)),  Q = k n^2 + 1 (chi_{-4k}, Q(sqrt -k))
     C(P)  = (1/2 if k odd, else 1) * prod_{odd p | k} p/(p-1) * L(1, chi_{4k})^-1 * prod_{odd p not | k} (1 - chi/(p-1))/(1 - chi/p)
 
-Every factor of R is at most 1 and at least 1 - 4/(p-2)^2, so the true R lies in [R_1e8 * exp(-4/(10^8 - 4)), R_1e8].
+Every factor of R at an odd prime p is at most 1 and at least 1 - 4/(p-2)^2, so the true R lies in [R_1e8 * exp(-4/(10^8 - 4)), R_1e8].
 
   exact     certify.py: L(1, chi) from the class number formula (PARI quadclassunit). Conditional on GRH.
   range     bach_bound.py: te Riele and Williams (2003) formula (3-2), T = 5 * 10^8, applied to the primitive
