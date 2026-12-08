@@ -101,3 +101,16 @@ points were confirmed against the records and fixed:
 - Of the minor points, six were fixed (wording, one table heading, one leftover name on the control page).
   Left as they are: the entry of 6 Dec above is an unchanged copy; the web addresses carry the name of the
   GitHub account, which they need.
+
+**Checks after the fixes, run in this repository's own folder (8 Dec 2026, about 10:40 to 10:55 UTC):**
+
+- `tests/test_cpu.py` (sections 1 to 3), `tests/test_record.py`, `tests/test_panel.py`: pass.
+- `tests/test_verify.py` (about 8 minutes, with PARI and the graphics card): T5 (i), (ii) and (iii) pass; the
+  part that needs a scratch run of the search was skipped, as the README says.
+- `tests/test_resume.py` (graphics card): a stopped and resumed run gave the same result as an uninterrupted one.
+- `software/kt_record.py` was run again on the committed result files. `results/kt_record.md` came out
+  unchanged. `results/kt_record.json` gained one empty field per size (`excluded_not_squarefree`, the list of k
+  thrown out by the full factorisation; it is empty at all 75 sizes): the committed file had been written before
+  the last review added that field. The file written now is the one committed; no number changed.
+- Figure `report/figures/kt_best_c2.png` was drawn again, because its legend called the sizes of 1 to 11 digits
+  a complete search; the points are the same.

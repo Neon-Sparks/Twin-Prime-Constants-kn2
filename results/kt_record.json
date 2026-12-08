@@ -41,6 +41,7 @@
    "coverage": "every k from 2 to 9 (k with p^2 | k for a prime p <= 251 skipped)",
    "seconds": 1.5,
    "candidates": 8,
+   "excluded_not_squarefree": [],
    "exact": 1.6746423049405161,
    "interval": [
     1.6744620690082361,
@@ -79,6 +80,7 @@
    "coverage": "every k from 10 to 99 (k with p^2 | k for a prime p <= 251 skipped)",
    "seconds": 1.0,
    "candidates": 90,
+   "excluded_not_squarefree": [],
    "exact": 3.7246169377491483,
    "interval": [
     3.7239113568430176,
@@ -125,6 +127,7 @@
    "coverage": "every k from 100 to 999 (k with p^2 | k for a prime p <= 251 skipped)",
    "seconds": 1.9,
    "candidates": 900,
+   "excluded_not_squarefree": [],
    "exact": 8.442071104220553,
    "interval": [
     8.440182334207389,
@@ -175,6 +178,7 @@
    "coverage": "every k from 1000 to 9999 (k with p^2 | k for a prime p <= 251 skipped)",
    "seconds": 5.9,
    "candidates": 9000,
+   "excluded_not_squarefree": [],
    "exact": 8.598653604506621,
    "interval": [
     8.596221749477703,
@@ -229,6 +233,7 @@
    "coverage": "every k from 10000 to 99999 (k with p^2 | k for a prime p <= 251 skipped)",
    "seconds": 18.1,
    "candidates": 90000,
+   "excluded_not_squarefree": [],
    "exact": 9.273206079218356,
    "interval": [
     9.270225048167166,
@@ -287,6 +292,7 @@
    "coverage": "every k from 100000 to 999999 (k with p^2 | k for a prime p <= 251 skipped)",
    "seconds": 18.9,
    "candidates": 900000,
+   "excluded_not_squarefree": [],
    "exact": 10.170914495350297,
    "interval": [
     10.167139585898571,
@@ -345,6 +351,7 @@
    "coverage": "every k from 1000000 to 9999999 (k with p^2 | k for a prime p <= 251 skipped)",
    "seconds": 18.4,
    "candidates": 9000000,
+   "excluded_not_squarefree": [],
    "exact": 11.16950026889413,
    "interval": [
     11.165252216165618,
@@ -403,6 +410,7 @@
    "coverage": "every k from 10000000 to 99999999 (k with p^2 | k for a prime p <= 251 skipped)",
    "seconds": 19.2,
    "candidates": 90000000,
+   "excluded_not_squarefree": [],
    "exact": 12.518821102396485,
    "interval": [
     12.513047968922155,
@@ -465,6 +473,7 @@
    "coverage": "every k from 100000000 to 999999999 (k with p^2 | k for a prime p <= 251 skipped)",
    "seconds": 27.3,
    "candidates": 900000000,
+   "excluded_not_squarefree": [],
    "exact": 13.21547888471472,
    "interval": [
     13.209199498771408,
@@ -531,6 +540,7 @@
    "coverage": "every k from 1000000000 to 9999999999 (k with p^2 | k for a prime p <= 251 skipped)",
    "seconds": 44.6,
    "candidates": 9000000000,
+   "excluded_not_squarefree": [],
    "exact": 14.595186230774189,
    "interval": [
     14.587519661943865,
@@ -601,6 +611,7 @@
    "coverage": "every k from 10000000000 to 99999999999 (k with p^2 | k for a prime p <= 251 skipped)",
    "seconds": 198.7,
    "candidates": 90000000000,
+   "excluded_not_squarefree": [],
    "exact": 14.909515517592418,
    "interval": [
     14.90075141766228,
@@ -674,6 +685,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2, stage 0] even k (no prime = 3 mod 4 forced), a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 13, 89, 97, 101, 109, 113; the whole size; combinations 0..1 of 2; [2*3, stage 0] even k with 3 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61 and at the filter primes 5, 73, 89, 97; the whole size; combinations 0..1 of 2; [2, stage 1] even k (no prime = 3 mod 4 forced), a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 13, 89, 97 (filters relaxed: primes above 97 free); the whole size; combinations 0..1 of 2; [2*3, stage 1] even k with 3 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61 and at the filter primes 5 (filters relaxed: primes above 5 free); the whole size; combinations 0..1 of 2; [2, stage 2] even k (no prime = 3 mod 4 forced), a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 13 (filters relaxed: primes above 13 free); the whole size; combinations 0..1 of 2; [2*3*7, stage 0] even k with 3, 7 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 5; the whole size; combinations 0..11 of 12; [2*3*7*11, stage 0] even k with 3, 7, 11 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41 and at the filter primes 5; the whole size; combinations 0..119 of 120; [2*3*7*11*19, stage 0] even k with 3, 7, 11, 19 dividing k once, in a best class (0 or non-residue) at 17, 29, 37 and at the filter primes 5; the whole size; combinations 0..2159 of 2160; [2*3*7*11*19*23, stage 0] even k with 3, 7, 11, 19, 23 dividing k once, in a best class (0 or non-residue) at 5, 13 and at the filter primes 17; the whole size; combinations 0..312 of 47520",
    "seconds": 127.9,
    "candidates": 11863064883,
+   "excluded_not_squarefree": [],
    "exact": 15.689926229712752,
    "interval": [
     15.67989645516687,
@@ -749,6 +761,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2, stage 0] even k (no prime = 3 mod 4 forced), in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 89, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..0 of 1; [2*3, stage 0] even k with 3 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 13, 89, 97, 101, 109, 113; the whole size; combinations 0..3 of 4; [2, stage 1] even k (no prime = 3 mod 4 forced), in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 89, 97, 101, 109, 113, 137, 149, 157 (filters relaxed: primes above 157 free); the whole size; combinations 0..0 of 1; [2*3, stage 1] even k with 3 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 13, 89, 97 (filters relaxed: primes above 97 free); the whole size; combinations 0..3 of 4; [2, stage 2] even k (no prime = 3 mod 4 forced), in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 89, 97, 101, 109, 113, 137 (filters relaxed: primes above 137 free); the whole size; combinations 0..0 of 1; [2*3, stage 2] even k with 3 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 13 (filters relaxed: primes above 13 free); the whole size; combinations 0..3 of 4; [2*3*7, stage 0] even k with 3, 7 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 13; the whole size; combinations 0..23 of 24; [2*3*7*11, stage 0] even k with 3, 7, 11 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41 and at the filter primes 53; the whole size; combinations 0..119 of 120; [2*3*7*11*19, stage 0] even k with 3, 7, 11, 19 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37 and at the filter primes 5; the whole size; combinations 0..2071 of 2160",
    "seconds": 130.4,
    "candidates": 126365871555,
+   "excluded_not_squarefree": [],
    "exact": 16.185194275846683,
    "interval": [
     16.174334756941477,
@@ -831,6 +844,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2, stage 0] even k (no prime = 3 mod 4 forced), a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 13, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197; the whole size; combinations 0..1 of 2; [2*3, stage 0] even k with 3 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 5, 13, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..1 of 2; [2*3*7, stage 0] even k with 3, 7 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 5, 13, 89, 97, 101, 109, 113; the whole size; combinations 0..11 of 12; [2, stage 1] even k (no prime = 3 mod 4 forced), a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 13, 97, 101, 109, 113, 137, 149, 157, 173 (filters relaxed: primes above 173 free); the whole size; combinations 0..1 of 2; [2*3, stage 1] even k with 3 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 5, 13, 97, 101, 109, 113, 137, 149, 157 (filters relaxed: primes above 157 free); the whole size; combinations 0..1 of 2; [2*3*7, stage 1] even k with 3, 7 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 5, 13, 89, 97 (filters relaxed: primes above 97 free); the whole size; combinations 0..11 of 12; [2, stage 2] even k (no prime = 3 mod 4 forced), a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 13, 97, 101, 109, 113, 137, 149 (filters relaxed: primes above 149 free); the whole size; combinations 0..1 of 2; [2*3, stage 2] even k with 3 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 5, 13, 97, 101, 109, 113, 137 (filters relaxed: primes above 137 free); the whole size; combinations 0..1 of 2; [2*3*7, stage 2] even k with 3, 7 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 5, 13 (filters relaxed: primes above 13 free); the whole size; combinations 0..8 of 12; [2*3*7*11, stage 0] even k with 3, 7, 11 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53 and at the filter primes 5; the whole size; combinations 0..119 of 120; [2*3*7*11*19, stage 0] even k with 3, 7, 11, 19 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41 and at the filter primes 13; the whole size; combinations 0..1189 of 4320",
    "seconds": 127.5,
    "candidates": 957132948555,
+   "excluded_not_squarefree": [],
    "exact": 17.85491395215776,
    "interval": [
     17.84212755352592,
@@ -914,6 +928,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2, stage 0] even k (no prime = 3 mod 4 forced), a non-residue mod 5, 17, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97 and at the filter primes 13, 29, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..15 of 16; [2*3, stage 0] even k with 3 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 13, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197; the whole size; combinations 0..3 of 4; [2, stage 1] even k (no prime = 3 mod 4 forced), a non-residue mod 5, 17, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97 and at the filter primes 13, 29, 101, 109, 113, 137, 149, 157 (filters relaxed: primes above 157 free); the whole size; combinations 0..15 of 16; [2*3, stage 1] even k with 3 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 13, 97, 101, 109, 113, 137, 149, 157, 173 (filters relaxed: primes above 173 free); the whole size; combinations 0..3 of 4; [2, stage 2] even k (no prime = 3 mod 4 forced), a non-residue mod 5, 17, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97 and at the filter primes 13, 29, 101, 109, 113 (filters relaxed: primes above 113 free); the whole size; combinations 0..5 of 16; [2*3, stage 2] even k with 3 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 13, 97, 101, 109, 113, 137, 149 (filters relaxed: primes above 149 free); the whole size; combinations 0..3 of 4; [2*3*7, stage 0] even k with 3, 7 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 13, 89, 97, 101, 109, 113; the whole size; combinations 0..23 of 24; [2*3*7, stage 1] even k with 3, 7 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 13, 89, 97 (filters relaxed: primes above 97 free); the whole size; combinations 0..23 of 24; [2*3*7, stage 2] even k with 3, 7 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 13 (filters relaxed: primes above 13 free); the whole size; combinations 0..0 of 24",
    "seconds": 116.9,
    "candidates": 2017899625455,
+   "excluded_not_squarefree": [],
    "exact": 17.435797095490393,
    "interval": [
     17.42211041364159,
@@ -992,6 +1007,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3, stage 0] even k with 3 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 29, 37, 41, 53, 61, 73, 89, 97 and at the filter primes 13, 17, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241; the whole size; combinations 0..3 of 4; [2*3*7, stage 0] even k with 3, 7 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 89, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..11 of 12; [2*3*7*11, stage 0] even k with 3, 7, 11 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61 and at the filter primes 73, 89, 97, 101, 109, 113; the whole size; combinations 0..119 of 120; [2*3, stage 1] even k with 3 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 29, 37, 41, 53, 61, 73, 89, 97 and at the filter primes 13, 17, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197 (filters relaxed: primes above 197 free); the whole size; combinations 0..3 of 4; [2*3*7, stage 1] even k with 3, 7 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 89, 97, 101, 109, 113, 137, 149, 157 (filters relaxed: primes above 157 free); the whole size; combinations 0..11 of 12; [2*3*7*11, stage 1] even k with 3, 7, 11 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61 and at the filter primes 73, 89, 97 (filters relaxed: primes above 97 free); the whole size; combinations 0..54 of 120; [2*3, stage 2] even k with 3 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 29, 37, 41, 53, 61, 73, 89, 97 and at the filter primes 13, 17, 101, 109, 113, 137, 149, 157, 173 (filters relaxed: primes above 173 free); the whole size; combinations 0..1 of 4; [2*3*7, stage 2] even k with 3, 7 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 89, 97, 101, 109, 113, 137 (filters relaxed: primes above 137 free); the whole size; combinations 0..5 of 12; [2*3*7*11, stage 2] even k with 3, 7, 11 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61 and at the filter primes 73 (filters relaxed: primes above 73 free); the whole size; combinations 55..61 of 120; [2, stage 0] even k (no prime = 3 mod 4 forced), a non-residue mod 5, 13, 17, 29, in a best class (0 or non-residue) at 41, 53, 61, 73, 89, 97 and at the filter primes 37, 101, 109, 113, 137, 149; the whole size; combinations 0..16 of 1344",
    "seconds": 135.2,
    "candidates": 5334580391175,
+   "excluded_not_squarefree": [],
    "exact": 17.8434494314604,
    "interval": [
     17.828659197123606,
@@ -1072,6 +1088,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2, stage 0] even k (no prime = 3 mod 4 forced), a non-residue mod 5, 17, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 13, 29, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269; the whole size; combinations 0..15 of 16; [2*3, stage 0] even k with 3 dividing k once, a non-residue mod 5, 13, 17, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97 and at the filter primes 29, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..191 of 192; [2, stage 1] even k (no prime = 3 mod 4 forced), a non-residue mod 5, 17, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 13, 29, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233 (filters relaxed: primes above 233 free); the whole size; combinations 0..1 of 16; [2*3, stage 1] even k with 3 dividing k once, a non-residue mod 5, 13, 17, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97 and at the filter primes 29, 101, 109, 113, 137, 149, 157 (filters relaxed: primes above 157 free); the whole size; combinations 0..8 of 192",
    "seconds": 151.6,
    "candidates": 30488689546245,
+   "excluded_not_squarefree": [],
    "exact": 18.163277196181426,
    "interval": [
     18.147415147966626,
@@ -1160,6 +1177,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7, stage 0] even k with 3, 7 dividing k once, a non-residue mod 13, 17, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97 and at the filter primes 5, 29, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..232 of 576; [2*3*7*11, stage 0] even k with 3, 7, 11 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 89, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..100 of 120; [2*3*7*11*19, stage 0] even k with 3, 7, 11, 19 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61 and at the filter primes 5, 73, 89, 97; the whole size; combinations 0..287 of 2160",
    "seconds": 143.4,
    "candidates": 9977431833180,
+   "excluded_not_squarefree": [],
    "exact": 18.78622511840684,
    "interval": [
     18.76881100247888,
@@ -1248,6 +1266,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7, stage 0] even k with 3, 7 dividing k once, a non-residue mod 5, 13, in a best class (0 or non-residue) at 29, 37, 41, 53, 61, 73, 89, 97 and at the filter primes 17, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241; the whole size; combinations 0..34 of 144; [2*3*7*11, stage 0] even k with 3, 7, 11 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 13, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197; the whole size; combinations 0..131 of 240; [2*3*7*11*19, stage 0] even k with 3, 7, 11, 19 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 5, 13, 89, 97, 101, 109, 113; the whole size; combinations 0..348 of 2160",
    "seconds": 145.4,
    "candidates": 24795310029840,
+   "excluded_not_squarefree": [],
    "exact": 19.207969908189153,
    "interval": [
     19.189132659747163,
@@ -1332,6 +1351,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11, stage 0] even k with 3, 7, 11 dividing k once, a non-residue mod 13, 17, 29, in a best class (0 or non-residue) at 41, 53, 61, 73, 89, 97 and at the filter primes 5, 37, 101, 109, 113, 137; the whole size; combinations 0..252 of 80640; [2*3*7*11*19, stage 0] even k with 3, 7, 11, 19 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 5, 89, 97, 101, 109, 113, 137, 149, 157; the whole size; combinations 0..217 of 2160; [2*3*7*11*19*23, stage 0] even k with 3, 7, 11, 19, 23 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53 and at the filter primes 61; the whole size; combinations 0..390 of 47520",
    "seconds": 169.4,
    "candidates": 2920338206100,
+   "excluded_not_squarefree": [],
    "exact": 19.586603946025356,
    "interval": [
     19.56706925049731,
@@ -1420,6 +1440,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11, stage 0] even k with 3, 7, 11 dividing k once, a non-residue mod 5, 13, in a best class (0 or non-residue) at 29, 37, 41, 53, 61, 73, 89, 97 and at the filter primes 17, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241; the whole size; combinations 0..34 of 1440; [2*3*7*11*19, stage 0] even k with 3, 7, 11, 19 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 5, 13, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..124 of 2160; [2*3*7*11*19*23, stage 0] even k with 3, 7, 11, 19, 23 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61 and at the filter primes 5, 73, 89, 97; the whole size; combinations 0..287 of 47520",
    "seconds": 141.1,
    "candidates": 23778552997080,
+   "excluded_not_squarefree": [],
    "exact": 19.677776598485273,
    "interval": [
     19.656839134808177,
@@ -1514,6 +1535,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19, stage 0] even k with 3, 7, 11, 19 dividing k once, a non-residue mod 5, 13, 29, in a best class (0 or non-residue) at 41, 53, 61, 73, 89, 97 and at the filter primes 17, 37, 101, 109, 113, 137; the whole size; combinations 0..276 of 362880; [2*3*7*11*19*23, stage 0] even k with 3, 7, 11, 19, 23 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 13, 89, 97, 101, 109, 113; the whole size; combinations 0..246 of 95040; [2*3*7*11*19*23*31, stage 0] even k with 3, 7, 11, 19, 23, 31 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53 and at the filter primes 5; the whole size; combinations 0..619 of 1425600",
    "seconds": 184.3,
    "candidates": 815567175360,
+   "excluded_not_squarefree": [],
    "exact": 19.54596775151539,
    "interval": [
     19.524656262542038,
@@ -1603,6 +1625,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19, stage 0] even k with 3, 7, 11, 19 dividing k once, a non-residue mod 17, in a best class (0 or non-residue) at 29, 37, 41, 53, 61, 73, 89, 97 and at the filter primes 5, 13, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241; the whole size; combinations 0..36 of 17280; [2*3*7*11*19*23, stage 0] even k with 3, 7, 11, 19, 23 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 89, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..100 of 47520; [2*3*7*11*19*23*31, stage 0] even k with 3, 7, 11, 19, 23, 31 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53 and at the filter primes 61; the whole size; combinations 0..390 of 1425600",
    "seconds": 127.5,
    "candidates": 18671813748315,
+   "excluded_not_squarefree": [],
    "exact": 19.934144825768783,
    "interval": [
     19.911731914640097,
@@ -1693,6 +1716,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19, stage 0] even k with 3, 7, 11, 19 dividing k once, a non-residue mod 5, 13, 29, 37, in a best class (0 or non-residue) at 53, 61, 73, 89, 97, 101 and at the filter primes 17, 41, 109, 113, 137, 149, 157, 173; the whole size; combinations 0..364 of 6531840; [2*3*7*11*19*23, stage 0] even k with 3, 7, 11, 19, 23 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 13, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197; the whole size; combinations 0..131 of 95040; [2*3*7*11*19*23*31, stage 0] even k with 3, 7, 11, 19, 23, 31 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61 and at the filter primes 5, 73, 89, 97; the whole size; combinations 0..287 of 1425600",
    "seconds": 190.2,
    "candidates": 11270829665655,
+   "excluded_not_squarefree": [],
    "exact": 19.97928355318567,
    "interval": [
     19.955626831907033,
@@ -1772,6 +1796,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19, stage 0] even k with 3, 7, 11, 19 dividing k once, a non-residue mod 17, 29, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 5, 13, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269; the whole size; combinations 0..10 of 241920; [2*3*7*11*19*23, stage 0] even k with 3, 7, 11, 19, 23 dividing k once, a non-residue mod 5, 17, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97 and at the filter primes 13, 29, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..243 of 760320; [2*3*7*11*19*23*31, stage 0] even k with 3, 7, 11, 19, 23, 31 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 13, 89, 97, 101, 109, 113; the whole size; combinations 0..246 of 2851200",
    "seconds": 163.8,
    "candidates": 22345360801470,
+   "excluded_not_squarefree": [],
    "exact": 20.377572032848825,
    "interval": [
     20.35208679830459,
@@ -1854,6 +1879,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23, stage 0] even k with 3, 7, 11, 19, 23 dividing k once, a non-residue mod 5, 13, 17, 29, in a best class (0 or non-residue) at 41, 53, 61, 73, 89, 97 and at the filter primes 37, 101, 109, 113, 137, 149; the whole size; combinations 0..286 of 63866880; [2*3*7*11*19*23*31, stage 0] even k with 3, 7, 11, 19, 23, 31 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 89, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..100 of 1425600; [2*3*7*11*19*23*31*43, stage 0] even k with 3, 7, 11, 19, 23, 31, 43 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 5; the whole size; combinations 0..268 of 59875200",
    "seconds": 143.8,
    "candidates": 3961827413145,
+   "excluded_not_squarefree": [],
    "exact": 20.487562298929813,
    "interval": [
     20.460957186837792,
@@ -1957,6 +1983,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23, stage 0] even k with 3, 7, 11, 19, 23 dividing k once, a non-residue mod 5, 17, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 13, 29, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269; the whole size; combinations 0..10 of 760320; [2*3*7*11*19*23*31, stage 0] even k with 3, 7, 11, 19, 23, 31 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 13, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197; the whole size; combinations 0..131 of 2851200; [2*3*7*11*19*23*31*43, stage 0] even k with 3, 7, 11, 19, 23, 31, 43 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61 and at the filter primes 5, 73, 89, 97; the whole size; combinations 0..287 of 59875200",
    "seconds": 138.9,
    "candidates": 25284888099135,
+   "excluded_not_squarefree": [],
    "exact": 21.125767072928415,
    "interval": [
     21.097378031854284,
@@ -2057,6 +2084,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23, stage 0] even k with 3, 7, 11, 19, 23 dividing k once, a non-residue mod 5, 13, 17, 29, in a best class (0 or non-residue) at 41, 53, 61, 73, 89, 97, 101 and at the filter primes 37, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233; the whole size; combinations 0..136 of 63866880; [2*3*7*11*19*23*31, stage 0] even k with 3, 7, 11, 19, 23, 31 dividing k once, a non-residue mod 5, 17, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97 and at the filter primes 13, 29, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..243 of 22809600; [2*3*7*11*19*23*31*43, stage 0] even k with 3, 7, 11, 19, 23, 31, 43 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61 and at the filter primes 73, 89, 97, 101, 109, 113; the whole size; combinations 0..379 of 59875200",
    "seconds": 193.6,
    "candidates": 17027387511435,
+   "excluded_not_squarefree": [],
    "exact": 21.38991831201143,
    "interval": [
     21.36031859397936,
@@ -2148,6 +2176,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31, stage 0] even k with 3, 7, 11, 19, 23, 31 dividing k once, a non-residue mod 5, 13, 17, 29, in a best class (0 or non-residue) at 41, 53, 61, 73, 89, 97 and at the filter primes 37, 101, 109, 113, 137, 149; the whole size; combinations 0..286 of 1916006400; [2*3*7*11*19*23*31*43, stage 0] even k with 3, 7, 11, 19, 23, 31, 43 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 5, 89, 97, 101, 109, 113, 137, 149, 157; the whole size; combinations 0..217 of 59875200; [2*3*7*11*19*23*31*43*47, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 5; the whole size; combinations 0..268 of 2754259200",
    "seconds": 166.8,
    "candidates": 2969281028070,
+   "excluded_not_squarefree": [],
    "exact": 21.643115790976033,
    "interval": [
     21.61236296011733,
@@ -2248,6 +2277,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31, stage 0] even k with 3, 7, 11, 19, 23, 31 dividing k once, a non-residue mod 5, 17, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 13, 29, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269; the whole size; combinations 0..10 of 22809600; [2*3*7*11*19*23*31*43, stage 0] even k with 3, 7, 11, 19, 23, 31, 43 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 5, 13, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..124 of 59875200; [2*3*7*11*19*23*31*43*47, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 13; the whole size; combinations 0..290 of 5508518400; [2*3*7*11*19*23*31*43*47, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 13; the whole size; combinations 291..296 of 5508518400",
    "seconds": 138.5,
    "candidates": 24681921242265,
+   "excluded_not_squarefree": [],
    "exact": 21.620112202056177,
    "interval": [
     21.58837416400118,
@@ -2348,6 +2378,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43, stage 0] even k with 3, 7, 11, 19, 23, 31, 43 dividing k once, a non-residue mod 5, 13, 29, in a best class (0 or non-residue) at 41, 53, 61, 73, 89, 97 and at the filter primes 17, 37, 101, 109, 113, 137; the whole size; combinations 0..276 of 10059033600; [2*3*7*11*19*23*31*43*47, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61 and at the filter primes 73, 89, 97, 101, 109, 113; the whole size; combinations 0..379 of 2754259200; [2*3*7*11*19*23*31*43*47*59, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53 and at the filter primes 5; the whole size; combinations 0..918 of 159747033600",
    "seconds": 186.5,
    "candidates": 758338306110,
+   "excluded_not_squarefree": [],
    "exact": 21.401048338875555,
    "interval": [
     21.3689488866837,
@@ -2445,6 +2476,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31, stage 0] even k with 3, 7, 11, 19, 23, 31 dividing k once, a non-residue mod 5, 17, 37, 41, in a best class (0 or non-residue) at 53, 61, 73, 89, 97, 101, 109 and at the filter primes 13, 29, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241; the whole size; combinations 0..66 of 8211456000; [2*3*7*11*19*23*31*43, stage 0] even k with 3, 7, 11, 19, 23, 31, 43 dividing k once, a non-residue mod 17, in a best class (0 or non-residue) at 29, 37, 41, 53, 61, 73, 89, 97 and at the filter primes 5, 13, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241; the whole size; combinations 0..36 of 479001600; [2*3*7*11*19*23*31*43*47, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 13, 89, 97, 101, 109, 113; the whole size; combinations 0..246 of 5508518400",
    "seconds": 156.1,
    "candidates": 28367218590795,
+   "excluded_not_squarefree": [],
    "exact": 21.794297161791235,
    "interval": [
     21.759605863549787,
@@ -2553,6 +2585,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43, stage 0] even k with 3, 7, 11, 19, 23, 31, 43 dividing k once, a non-residue mod 5, 13, 29, in a best class (0 or non-residue) at 41, 53, 61, 73, 89, 97, 101 and at the filter primes 17, 37, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229; the whole size; combinations 0..134 of 10059033600; [2*3*7*11*19*23*31*43*47, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 89, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..100 of 2754259200; [2*3*7*11*19*23*31*43*47*59, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 5; the whole size; combinations 0..268 of 159747033600",
    "seconds": 144.7,
    "candidates": 13423488371055,
+   "excluded_not_squarefree": [],
    "exact": 22.203666209639564,
    "interval": [
     22.167628639292474,
@@ -2650,6 +2683,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43, stage 0] even k with 3, 7, 11, 19, 23, 31, 43 dividing k once, a non-residue mod 17, 29, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 5, 13, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269; the whole size; combinations 0..10 of 6706022400; [2*3*7*11*19*23*31*43*47, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 13, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197; the whole size; combinations 0..131 of 5508518400; [2*3*7*11*19*23*31*43*47*59, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61 and at the filter primes 5, 73, 89, 97; the whole size; combinations 0..287 of 159747033600",
    "seconds": 137.7,
    "candidates": 25284888099135,
+   "excluded_not_squarefree": [],
    "exact": 21.961532963201936,
    "interval": [
     21.92496903119348,
@@ -2756,6 +2790,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43, stage 0] even k with 3, 7, 11, 19, 23, 31, 43 dividing k once, a non-residue mod 5, 13, 29, 37, in a best class (0 or non-residue) at 53, 61, 73, 89, 97, 101, 109 and at the filter primes 17, 41, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241; the whole size; combinations 0..66 of 181062604800; [2*3*7*11*19*23*31*43*47, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47 dividing k once, a non-residue mod 13, 17, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97 and at the filter primes 5, 29, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..232 of 132204441600; [2*3*7*11*19*23*31*43*47*59, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 13, 89, 97, 101, 109, 113; the whole size; combinations 0..246 of 319494067200",
    "seconds": 180.9,
    "candidates": 19593887014485,
+   "excluded_not_squarefree": [],
    "exact": 22.326577596590685,
    "interval": [
     22.288324985118177,
@@ -2857,6 +2892,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47 dividing k once, a non-residue mod 5, 17, in a best class (0 or non-residue) at 29, 37, 41, 53, 61, 73, 89, 97 and at the filter primes 13, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241; the whole size; combinations 0..34 of 44068147200; [2*3*7*11*19*23*31*43*47*59, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 5, 89, 97, 101, 109, 113, 137, 149, 157; the whole size; combinations 0..217 of 159747033600; [2*3*7*11*19*23*31*43*47*59*67, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53 and at the filter primes 5; the whole size; combinations 0..619 of 10543304217600",
    "seconds": 160.8,
    "candidates": 16856246414385,
+   "excluded_not_squarefree": [],
    "exact": 22.562258309342624,
    "interval": [
     22.52237322770319,
@@ -2975,6 +3011,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47 dividing k once, a non-residue mod 13, 17, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 5, 29, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269; the whole size; combinations 0..10 of 132204441600; [2*3*7*11*19*23*31*43*47*59, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 13, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197; the whole size; combinations 0..131 of 319494067200; [2*3*7*11*19*23*31*43*47*59*67, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 13; the whole size; combinations 0..290 of 21086608435200; [2*3*7*11*19*23*31*43*47*59*67, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 13; the whole size; combinations 291..295 of 21086608435200",
    "seconds": 140.3,
    "candidates": 25207341890535,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     22.39648006781522,
@@ -3076,6 +3113,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47 dividing k once, a non-residue mod 5, 17, 29, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 13, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269, 277; the whole size; combinations 0..10 of 616954060800; [2*3*7*11*19*23*31*43*47*59, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 5, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241; the whole size; combinations 0..19 of 159747033600; [2*3*7*11*19*23*31*43*47*59*67, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 5, 13, 89, 97, 101, 109, 113; the whole size; combinations 0..348 of 10543304217600; [2*3*7*11*19*23*31*43*47*59*67, stage 1] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 5, 13, 89, 97 (filters relaxed: primes above 97 free); the whole size; combinations 349..350 of 10543304217600",
    "seconds": 125.5,
    "candidates": 26380047955590,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     22.753403237763134,
@@ -3183,6 +3221,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59 dividing k once, a non-residue mod 5, 13, 17, 29, in a best class (0 or non-residue) at 41, 53, 61, 73, 89, 97 and at the filter primes 37, 101, 109, 113, 137, 149; the whole size; combinations 0..286 of 214700013158400; [2*3*7*11*19*23*31*43*47*59*67, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 13, 89, 97, 101, 109, 113; the whole size; combinations 0..246 of 21086608435200; [2*3*7*11*19*23*31*43*47*59*67*71, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53 and at the filter primes 13; the whole size; combinations 0..926 of 1476062590464000",
    "seconds": 194.0,
    "candidates": 824943657195,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     22.566098752047317,
@@ -3298,6 +3337,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59 dividing k once, a non-residue mod 5, 13, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 17, 29, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269; the whole size; combinations 0..10 of 1916964403200; [2*3*7*11*19*23*31*43*47*59*67, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 89, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..100 of 10543304217600; [2*3*7*11*19*23*31*43*47*59*67*71, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 5; the whole size; combinations 0..268 of 738031295232000; [2*3*7*11*19*23*31*43*47*59*67, stage 1] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 89, 97, 101, 109, 113, 137, 149, 157 (filters relaxed: primes above 157 free); the whole size; combinations 101..101 of 10543304217600; [2*3*7*11*19*23*31*43*47*59*67*71, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 5; the whole size; combinations 269..274 of 738031295232000",
    "seconds": 120.0,
    "candidates": 18870779692800,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     22.871006931008882,
@@ -3409,6 +3449,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59 dividing k once, a non-residue mod 5, 13, 17, 29, 37, in a best class (0 or non-residue) at 53, 61, 73, 89, 97, 101 and at the filter primes 41, 109, 113, 137, 149, 157, 173; the whole size; combinations 0..242 of 3864600236851200; [2*3*7*11*19*23*31*43*47*59*67, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 13, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197; the whole size; combinations 0..131 of 21086608435200; [2*3*7*11*19*23*31*43*47*59*67*71, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 13; the whole size; combinations 0..290 of 1476062590464000",
    "seconds": 177.5,
    "candidates": 10768178526840,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     23.55627200052309,
@@ -3516,6 +3557,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59 dividing k once, a non-residue mod 13, 17, 29, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 5, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269, 277; the whole size; combinations 0..10 of 107350006579200; [2*3*7*11*19*23*31*43*47*59*67, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 29, 37, 41, 53, 61, 73, 89, 97 and at the filter primes 13, 17, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241; the whole size; combinations 0..36 of 21086608435200; [2*3*7*11*19*23*31*43*47*59*67*71, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61 and at the filter primes 73, 89, 97, 101, 109, 113; the whole size; combinations 0..379 of 738031295232000; [2*3*7*11*19*23*31*43*47*59*67*71, stage 1] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61 and at the filter primes 73, 89, 97 (filters relaxed: primes above 97 free); the whole size; combinations 380..380 of 738031295232000",
    "seconds": 137.0,
    "candidates": 30767675557185,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     23.361358542776287,
@@ -3632,6 +3674,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59 dividing k once, a non-residue mod 5, 13, 17, 29, 37, 41, in a best class (0 or non-residue) at 61, 73, 89, 97, 101, 109 and at the filter primes 53, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..228 of 77292004737024000; [2*3*7*11*19*23*31*43*47*59*67, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67 dividing k once, a non-residue mod 5, 13, in a best class (0 or non-residue) at 29, 37, 41, 53, 61, 73, 89, 97 and at the filter primes 17, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241; the whole size; combinations 0..34 of 126519650611200; [2*3*7*11*19*23*31*43*47*59*67*71, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 13, 89, 97, 101, 109, 113; the whole size; combinations 0..246 of 1476062590464000",
    "seconds": 151.1,
    "candidates": 16340954043645,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     23.480615760516258,
@@ -3739,6 +3782,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67 dividing k once, a non-residue mod 5, 29, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 13, 17, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269; the whole size; combinations 0..10 of 295212518092800; [2*3*7*11*19*23*31*43*47*59*67*71, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 89, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..100 of 738031295232000; [2*3*7*11*19*23*31*43*47*59*67*71*79, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 5; the whole size; combinations 0..268 of 57566441028096000; [2*3*7*11*19*23*31*43*47*59*67*71*79, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 5; the whole size; combinations 269..274 of 57566441028096000",
    "seconds": 118.2,
    "candidates": 18835748643915,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     23.76361429155973,
@@ -3858,6 +3902,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67 dividing k once, a non-residue mod 5, 13, 29, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 17, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269, 277; the whole size; combinations 0..10 of 1771275108556800; [2*3*7*11*19*23*31*43*47*59*67*71, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 5, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241; the whole size; combinations 0..19 of 738031295232000; [2*3*7*11*19*23*31*43*47*59*67*71*79, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61 and at the filter primes 5, 73, 89, 97; the whole size; combinations 0..287 of 57566441028096000; [2*3*7*11*19*23*31*43*47*59*67*71*79, stage 1] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61 and at the filter primes 5 (filters relaxed: primes above 5 free); the whole size; combinations 288..288 of 57566441028096000; [2*3*7*11*19*23*31*43*47*59*67*71*79, stage 1] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61 and at the filter primes 5 (filters relaxed: primes above 5 free); the whole size; combinations 289..289 of 57566441028096000",
    "seconds": 491.0,
    "candidates": 25886051555805,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     23.883338881087383,
@@ -3978,6 +4023,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67 dividing k once, a non-residue mod 13, 17, 29, 37, 41, in a best class (0 or non-residue) at 61, 73, 89, 97, 101, 109 and at the filter primes 5, 53, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..314 of 2550636156321792000; [2*3*7*11*19*23*31*43*47*59*67*71, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 97, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269; the whole size; combinations 0..6 of 738031295232000; [2*3*7*11*19*23*31*43*47*59*67*71*79, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61 and at the filter primes 73, 89, 97, 101, 109, 113; the whole size; combinations 0..379 of 57566441028096000",
    "seconds": 127.8,
    "candidates": 13629239196300,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     23.881135454124053,
@@ -4106,6 +4152,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71 dividing k once, a non-residue mod 13, 17, in a best class (0 or non-residue) at 29, 37, 41, 53, 61, 73, 89, 97 and at the filter primes 5, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257; the whole size; combinations 0..36 of 35425502171136000; [2*3*7*11*19*23*31*43*47*59*67*71*79, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 5, 89, 97, 101, 109, 113, 137, 149, 157; the whole size; combinations 0..217 of 57566441028096000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53 and at the filter primes 13; the whole size; combinations 0..926 of 9440896328607744000",
    "seconds": 166.4,
    "candidates": 17668673841420,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     24.20804230533489,
@@ -4234,6 +4281,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71 dividing k once, a non-residue mod 5, 13, 17, in a best class (0 or non-residue) at 29, 37, 41, 53, 61, 73, 89, 97 and at the filter primes 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257; the whole size; combinations 0..35 of 70851004342272000; [2*3*7*11*19*23*31*43*47*59*67*71*79, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 5, 13, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..124 of 57566441028096000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 5; the whole size; combinations 0..268 of 4720448164303872000",
    "seconds": 145.1,
    "candidates": 24108485063670,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     24.227257182876826,
@@ -4351,6 +4399,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79 dividing k once, a non-residue mod 5, 13, 29, in a best class (0 or non-residue) at 41, 53, 61, 73, 89, 97 and at the filter primes 17, 37, 101, 109, 113, 137; the whole size; combinations 0..276 of 9671162092720128000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61 and at the filter primes 5, 73, 89, 97; the whole size; combinations 0..287 of 4720448164303872000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41 and at the filter primes 13; the whole size; combinations 0..996 of 962971425517989888000",
    "seconds": 158.5,
    "candidates": 488168487450,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     24.085369334564003,
@@ -4468,6 +4517,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71 dividing k once, a non-residue mod 5, 13, 17, 29, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269, 277, 281; the whole size; combinations 0..10 of 991914060791808000; [2*3*7*11*19*23*31*43*47*59*67*71*79, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79 dividing k once, a non-residue mod 17, in a best class (0 or non-residue) at 29, 37, 41, 53, 61, 73, 89, 97 and at the filter primes 5, 13, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241; the whole size; combinations 0..36 of 460531528224768000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 13, 89, 97, 101, 109, 113; the whole size; combinations 0..246 of 9440896328607744000",
    "seconds": 940.2,
    "candidates": 30818982292875,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     24.375635568633736,
@@ -4593,6 +4643,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79 dividing k once, a non-residue mod 5, 13, 29, 37, in a best class (0 or non-residue) at 53, 61, 73, 89, 97, 101 and at the filter primes 17, 41, 109, 113, 137, 149, 157, 173; the whole size; combinations 0..364 of 174080917668962304000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 5, 89, 97, 101, 109, 113, 137, 149, 157; the whole size; combinations 0..217 of 4720448164303872000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53 and at the filter primes 13; the whole size; combinations 0..926 of 962971425517989888000",
    "seconds": 212.0,
    "candidates": 3818093636070,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     24.824948903226414,
@@ -4711,6 +4762,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79 dividing k once, a non-residue mod 17, 29, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 5, 13, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269; the whole size; combinations 0..10 of 6447441395146752000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 13, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197; the whole size; combinations 0..131 of 9440896328607744000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 5; the whole size; combinations 0..268 of 481485712758994944000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 5; the whole size; combinations 269..273 of 481485712758994944000",
    "seconds": 139.2,
    "candidates": 25206350020425,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     24.551838583978217,
@@ -4825,6 +4877,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79 dividing k once, a non-residue mod 5, 17, 29, 37, 41, 53, in a best class (0 or non-residue) at 73, 89, 97, 101, 109 and at the filter primes 13, 61, 113, 137; the whole size; combinations 0..383 of 120696102917147197440000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 5, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241; the whole size; combinations 0..19 of 4720448164303872000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61 and at the filter primes 5, 73, 89, 97; the whole size; combinations 0..287 of 481485712758994944000",
    "seconds": 130.9,
    "candidates": 10688082870780,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     24.81939323217863,
@@ -4947,6 +5000,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79*83, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83 dividing k once, a non-residue mod 5, 13, 17, 29, in a best class (0 or non-residue) at 41, 53, 61, 73, 89, 97 and at the filter primes 37, 101, 109, 113, 137, 149; the whole size; combinations 0..286 of 6344282332824403968000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 5, 13, 89, 97, 101, 109, 113; the whole size; combinations 0..348 of 481485712758994944000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53 and at the filter primes 5; the whole size; combinations 0..918 of 51037485552453464064000",
    "seconds": 192.4,
    "candidates": 995082831225,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     24.89631259262942,
@@ -5073,6 +5127,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79*83, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83 dividing k once, a non-residue mod 5, 13, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 17, 29, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269; the whole size; combinations 0..10 of 56645377971646464000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 5, 89, 97, 101, 109, 113, 137, 149, 157; the whole size; combinations 0..217 of 481485712758994944000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53 and at the filter primes 13; the whole size; combinations 0..926 of 102074971104906928128000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53 and at the filter primes 13; the whole size; combinations 927..944 of 102074971104906928128000",
    "seconds": 164.3,
    "candidates": 17832178247940,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     25.18648376435259,
@@ -5204,6 +5259,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79*83, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83 dividing k once, a non-residue mod 5, 13, 17, 29, 37, in a best class (0 or non-residue) at 53, 61, 73, 89, 97, 101 and at the filter primes 41, 109, 113, 137, 149, 157, 173; the whole size; combinations 0..242 of 114197081990839271424000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 13, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197; the whole size; combinations 0..131 of 962971425517989888000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 5; the whole size; combinations 0..268 of 51037485552453464064000",
    "seconds": 176.9,
    "candidates": 10767186656730,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     25.00983354133889,
@@ -5332,6 +5388,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79*83, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83 dividing k once, a non-residue mod 13, 17, 29, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 5, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269, 277; the whole size; combinations 0..10 of 3172141166412201984000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 5, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241; the whole size; combinations 0..19 of 481485712758994944000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61 and at the filter primes 5, 73, 89, 97; the whole size; combinations 0..287 of 51037485552453464064000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107, stage 1] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61 and at the filter primes 5 (filters relaxed: primes above 5 free); the whole size; combinations 288..288 of 51037485552453464064000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107, stage 1] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61 and at the filter primes 5 (filters relaxed: primes above 5 free); the whole size; combinations 289..289 of 51037485552453464064000",
    "seconds": 124.2,
    "candidates": 25886051555805,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     25.295296988326008,
@@ -5455,6 +5512,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103 dividing k once, a non-residue mod 5, 13, 17, 29, in a best class (0 or non-residue) at 41, 53, 61, 73, 89, 97 and at the filter primes 37, 101, 109, 113, 137, 149; the whole size; combinations 0..286 of 647116797948089204736000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 5, 13, 89, 97, 101, 109, 113; the whole size; combinations 0..348 of 51037485552453464064000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41 and at the filter primes 5; the whole size; combinations 0..976 of 6430723179609136472064000",
    "seconds": 174.3,
    "candidates": 994114661715,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     25.384598771042384,
@@ -5586,6 +5644,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103 dividing k once, a non-residue mod 5, 13, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 17, 29, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269; the whole size; combinations 0..10 of 5777828553107939328000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 5, 89, 97, 101, 109, 113, 137, 149, 157; the whole size; combinations 0..217 of 51037485552453464064000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53 and at the filter primes 13; the whole size; combinations 0..926 of 12861446359218272944128000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53 and at the filter primes 13; the whole size; combinations 927..944 of 12861446359218272944128000",
    "seconds": 164.2,
    "candidates": 17832178247940,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     25.40048281696927,
@@ -5725,6 +5784,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103 dividing k once, a non-residue mod 5, 13, 17, 29, in a best class (0 or non-residue) at 41, 53, 61, 73, 89, 97, 101 and at the filter primes 37, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233; the whole size; combinations 0..136 of 647116797948089204736000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 5, 13, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..124 of 51037485552453464064000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 5; the whole size; combinations 0..268 of 6430723179609136472064000",
    "seconds": 170.2,
    "candidates": 19414939092885,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     25.619189147613213,
@@ -5858,6 +5918,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79*83, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83 dividing k once, a non-residue mod 5, 17, 29, 37, 41, 53, in a best class (0 or non-residue) at 73, 89, 97, 101, 109, 113, 137 and at the filter primes 13, 61, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269, 277, 281, 293; the whole size; combinations 0..1 of 9897080439206070190080000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103 dividing k once, a non-residue mod 13, 17, 29, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 5, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269, 277; the whole size; combinations 0..10 of 323558398974044602368000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107 dividing k once, a non-residue mod 5, 13, 29, in a best class (0 or non-residue) at 41, 53, 61, 73, 89, 97 and at the filter primes 17, 37, 101, 109, 113, 137; the whole size; combinations 0..276 of 8574297572812181962752000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107, stage 1] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107 dividing k once, a non-residue mod 5, 13, 29, in a best class (0 or non-residue) at 41, 53, 61, 73, 89, 97 and at the filter primes 17, 37, 101 (filters relaxed: primes above 101 free); the whole size; combinations 277..277 of 8574297572812181962752000",
    "seconds": 118.1,
    "candidates": 17483973809715,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     25.509681150585774,
@@ -6002,6 +6063,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103 dividing k once, a non-residue mod 5, 13, 17, 29, 37, 41, in a best class (0 or non-residue) at 61, 73, 89, 97, 101, 109 and at the filter primes 53, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..228 of 232962047261312113704960000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107 dividing k once, a non-residue mod 17, in a best class (0 or non-residue) at 29, 37, 41, 53, 61, 73, 89, 97 and at the filter primes 5, 13, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241; the whole size; combinations 0..36 of 408299884419627712512000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 5, 13, 89, 97, 101, 109, 113; the whole size; combinations 0..348 of 6430723179609136472064000",
    "seconds": 148.8,
    "candidates": 17328495993165,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     26.003365814758435,
@@ -6132,6 +6194,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103 dividing k once, a non-residue mod 5, 17, 29, 37, 41, in a best class (0 or non-residue) at 61, 73, 89, 97, 101, 109, 113 and at the filter primes 13, 53, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269; the whole size; combinations 0..2 of 38827007876885352284160000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107 dividing k once, a non-residue mod 5, 13, 29, in a best class (0 or non-residue) at 41, 53, 61, 73, 89, 97, 101 and at the filter primes 17, 37, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229; the whole size; combinations 0..134 of 8574297572812181962752000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 5, 89, 97, 101, 109, 113, 137, 149, 157; the whole size; combinations 0..217 of 6430723179609136472064000",
    "seconds": 128.0,
    "candidates": 13631926368060,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     25.6117725407453,
@@ -6264,6 +6327,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107 dividing k once, a non-residue mod 17, 29, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 5, 13, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269; the whole size; combinations 0..10 of 5716198381874787975168000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 89, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..100 of 6430723179609136472064000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 5; the whole size; combinations 0..268 of 835994013349187741368320000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 5; the whole size; combinations 269..273 of 835994013349187741368320000",
    "seconds": 118.3,
    "candidates": 18835703558910,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     26.110757110863975,
@@ -6403,6 +6467,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107 dividing k once, a non-residue mod 5, 13, 29, 37, in a best class (0 or non-residue) at 53, 61, 73, 89, 97, 101, 109 and at the filter primes 17, 41, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241; the whole size; combinations 0..66 of 154337356310619275329536000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 5, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241; the whole size; combinations 0..19 of 6430723179609136472064000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 13; the whole size; combinations 0..290 of 1671988026698375482736640000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 13; the whole size; combinations 291..294 of 1671988026698375482736640000",
    "seconds": 141.3,
    "candidates": 23356065370050,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     26.247316538584464,
@@ -6531,6 +6596,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107 dividing k once, a non-residue mod 17, 29, 37, 41, in a best class (0 or non-residue) at 53, 61, 73, 89, 97, 101, 109 and at the filter primes 5, 13, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257; the whole size; combinations 0..71 of 2057831417474923671060480000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 97, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269; the whole size; combinations 0..6 of 6430723179609136472064000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 5, 13, 89, 97, 101, 109, 113; the whole size; combinations 0..348 of 835994013349187741368320000",
    "seconds": 142.3,
    "candidates": 25408133892540,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     26.298617825148973,
@@ -6665,6 +6731,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107 dividing k once, a non-residue mod 5, 17, 29, 37, 41, in a best class (0 or non-residue) at 61, 73, 89, 97, 101, 109, 113 and at the filter primes 13, 53, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269; the whole size; combinations 0..2 of 4115662834949847342120960000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127 dividing k once, a non-residue mod 13, 17, in a best class (0 or non-residue) at 29, 37, 41, 53, 61, 73, 89, 97 and at the filter primes 5, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257; the whole size; combinations 0..36 of 308674712621238550659072000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 13, 89, 97, 101, 109, 113; the whole size; combinations 0..246 of 1671988026698375482736640000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131, stage 1] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 13, 89, 97 (filters relaxed: primes above 97 free); the whole size; combinations 247..247 of 1671988026698375482736640000",
    "seconds": 109.6,
    "candidates": 16748548356330,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     26.224739324605338,
@@ -6798,6 +6865,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107 dividing k once, a non-residue mod 5, 13, 17, 29, 37, 41, 53, 61, in a best class (0 or non-residue) at 89, 97, 101, 109, 113 and at the filter primes 73, 137, 149, 157; the whole size; combinations 0..302 of 19261302067565285561126092800000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127 dividing k once, a non-residue mod 5, 13, 17, in a best class (0 or non-residue) at 29, 37, 41, 53, 61, 73, 89, 97 and at the filter primes 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257; the whole size; combinations 0..35 of 617349425242477101318144000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61, 73 and at the filter primes 89, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..100 of 835994013349187741368320000",
    "seconds": 126.7,
    "candidates": 18357998035860,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     26.475944159259925,
@@ -6944,6 +7012,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127 dividing k once, a non-residue mod 13, 17, 29, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 5, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269, 277; the whole size; combinations 0..10 of 4321445976697339709227008000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 13, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197; the whole size; combinations 0..131 of 1671988026698375482736640000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131*139, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131, 139 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 13; the whole size; combinations 0..290 of 230734347684375816617656320000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131*139, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131, 139 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 13; the whole size; combinations 291..295 of 230734347684375816617656320000",
    "seconds": 141.5,
    "candidates": 25207341890535,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     26.689876351268765,
@@ -7092,6 +7161,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127 dividing k once, a non-residue mod 5, 13, 17, 29, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269, 277, 281; the whole size; combinations 0..10 of 8642891953394679418454016000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131 dividing k once, a non-residue mod 13, 17, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97 and at the filter primes 5, 29, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..232 of 40127712640761011585679360000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131*139, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131, 139 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61 and at the filter primes 5, 73, 89, 97; the whole size; combinations 0..287 of 115367173842187908308828160000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131, stage 1] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131 dividing k once, a non-residue mod 13, 17, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97 and at the filter primes 5, 29, 101, 109, 113, 137, 149, 157 (filters relaxed: primes above 157 free); the whole size; combinations 233..233 of 40127712640761011585679360000",
    "seconds": 961.5,
    "candidates": 21751756597305,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     26.554010599304014,
@@ -7223,6 +7293,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127 dividing k once, a non-residue mod 13, 17, 29, 37, 41, in a best class (0 or non-residue) at 53, 61, 73, 89, 97, 101, 109 and at the filter primes 5, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269; the whole size; combinations 0..72 of 1555720551611042295321722880000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131 dividing k once, a non-residue mod 5, 13, in a best class (0 or non-residue) at 29, 37, 41, 53, 61, 73, 89, 97 and at the filter primes 17, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241; the whole size; combinations 0..34 of 10031928160190252896419840000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131*139, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131, 139 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73 and at the filter primes 13, 89, 97, 101, 109, 113; the whole size; combinations 0..246 of 230734347684375816617656320000",
    "seconds": 162.1,
    "candidates": 28699091685495,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     26.81318378827991,
@@ -7362,6 +7433,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127 dividing k once, a non-residue mod 5, 13, 17, 29, 37, 41, in a best class (0 or non-residue) at 53, 61, 73, 89, 97, 101, 109 and at the filter primes 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269; the whole size; combinations 0..67 of 3111441103222084590643445760000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131 dividing k once, a non-residue mod 13, 17, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 5, 29, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269; the whole size; combinations 0..10 of 40127712640761011585679360000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131*139, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131, 139 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 5, 13, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..124 of 115367173842187908308828160000",
    "seconds": 149.7,
    "candidates": 37693525663080,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     26.762455387770213,
@@ -7497,6 +7569,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131 dividing k once, a non-residue mod 5, 13, 29, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97, 101 and at the filter primes 17, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257, 269, 277; the whole size; combinations 0..10 of 140446994242663540549877760000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131*139, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131, 139 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61, 73, 89 and at the filter primes 13, 97, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197; the whole size; combinations 0..131 of 230734347684375816617656320000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131*139*151, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131, 139, 151 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 5; the whole size; combinations 0..268 of 17305076076328186246324224000000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131*139*151, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131, 139, 151 dividing k once, in a best class (0 or non-residue) at 17, 29, 37, 41, 53, 61 and at the filter primes 5; the whole size; combinations 269..273 of 17305076076328186246324224000000",
    "seconds": 507.7,
    "candidates": 25206350020425,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     26.98201718014105,
@@ -7666,6 +7739,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131 dividing k once, a non-residue mod 13, 17, 29, 41, in a best class (0 or non-residue) at 53, 61, 73, 89, 97, 101, 109 and at the filter primes 5, 37, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257; the whole size; combinations 0..72 of 11235759539413083243990220800000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131*139, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131, 139 dividing k once, a non-residue mod 5, in a best class (0 or non-residue) at 29, 37, 41, 53, 61, 73, 89, 97 and at the filter primes 13, 17, 101, 109, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241; the whole size; combinations 0..36 of 230734347684375816617656320000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131*139*151, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131, 139, 151 dividing k once, in a best class (0 or non-residue) at 13, 17, 29, 37, 41, 53, 61 and at the filter primes 5, 73, 89, 97; the whole size; combinations 0..287 of 17305076076328186246324224000000",
    "seconds": 155.7,
    "candidates": 29195342335530,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     26.896065284538967,
@@ -7817,6 +7891,7 @@
    "coverage": "even k only (2 forced: odd k carry 1/2 at p = 2); other primes below the score limit free unless named: [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131 dividing k once, a non-residue mod 5, 13, 29, 37, 41, in a best class (0 or non-residue) at 53, 61, 73, 89, 97, 101, 109 and at the filter primes 17, 113, 137, 149, 157, 173, 181, 193, 197, 229, 233, 241, 257; the whole size; combinations 0..66 of 50560917927358874597955993600000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131*139, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131, 139 dividing k once, a non-residue mod 5, 13, 17, in a best class (0 or non-residue) at 37, 41, 53, 61, 73, 89, 97 and at the filter primes 29, 101, 109, 113, 137, 149, 157, 173, 181, 193; the whole size; combinations 0..182 of 11075248688850039197647503360000; [2*3*7*11*19*23*31*43*47*59*67*71*79*83*103*107*127*131*139*151, stage 0] even k with 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83, 103, 107, 127, 131, 139, 151 dividing k once, in a best class (0 or non-residue) at 5, 13, 17, 29, 37, 41, 53, 61 and at the filter primes 73, 89, 97, 101, 109, 113; the whole size; combinations 0..379 of 17305076076328186246324224000000",
    "seconds": 177.2,
    "candidates": 18179314925940,
+   "excluded_not_squarefree": [],
    "exact": null,
    "interval": [
     26.973200893690194,
