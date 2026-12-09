@@ -1,5 +1,8 @@
 # Twin-prime constants of kn² − 1 and kn² + 1: the best multiplier k for 1 to 75 digits
 
+[![DOI](https://img.shields.io/badge/DOI-10.6084%2Fm9.figshare.35260108-blue)](https://doi.org/10.6084/m9.figshare.35260108)
+
+
 For a whole number k, the two numbers kn² − 1 and kn² + 1 differ by 2, so whenever both are prime they are a twin
 prime pair. Some k give far more twins than others. This repository asks **which k gives the most**, and answers
 it for every size of k from 1 to 75 decimal digits.
