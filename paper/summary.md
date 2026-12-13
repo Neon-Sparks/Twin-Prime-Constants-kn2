@@ -40,7 +40,7 @@ A high-scoring k gives many more twins in the same stretch of n: 4.6 to 57 times
 But if the aim is to find one very large twin prime as fast as possible, the choice of k matters little: once the
 candidates with small divisors have been thrown out, each remaining candidate is about as likely to be a twin
 whatever the k. That measurement was made with the companion program, which finds and proves large twins
-(<https://github.com/Neon-Sparks/kt-twin-prime-search>).
+(<https://github.com/Neon-Sparks/kt-prime-search>).
 
 ## How we kept ourselves honest
 

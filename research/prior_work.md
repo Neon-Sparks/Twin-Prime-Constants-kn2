@@ -2,7 +2,7 @@
 
 Copied from the original project when it was split on 8 Dec 2026, keeping the parts that concern the best-k
 research (the notes on proof methods and on the software are in the companion repository,
-<https://github.com/Neon-Sparks/kt-twin-prime-search>).
+<https://github.com/Neon-Sparks/kt-prime-search>).
 
 Checked on 2026-12-06 with web searches (standard mode). Only sources that actually appeared in the results are
 listed. Descriptions of what each covers come from the search summaries and titles; I did not read the papers in full,

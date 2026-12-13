@@ -10,7 +10,7 @@ Format: each test is written here before it runs. Each entry has:
 
 These are the tests T1 to T7 of the original project, copied unchanged when the project was split on 8 Dec 2026
 (the later tests, T8 onwards, concern the proving software and are in the companion repository,
-<https://github.com/Neon-Sparks/kt-twin-prime-search>). Words such as "Task 5", "ruling R3", "the plan" and
+<https://github.com/Neon-Sparks/kt-prime-search>). Words such as "Task 5", "ruling R3", "the plan" and
 "design section 3.3" refer to the working plan and the design document of the original project, which are in
 that repository's history; nothing in them is needed to read the entries. "Exact" in these entries means the
 closed-form value from class numbers, conditional on GRH (paper, Section 2.4).

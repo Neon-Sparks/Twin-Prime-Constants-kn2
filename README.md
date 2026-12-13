@@ -17,7 +17,7 @@ two random odd numbers of the same size".
   result), [`LOG.md`](LOG.md) (dated findings), [`research/prior_work.md`](research/prior_work.md).
 
 This is one half of a project that was split in two on 8 December 2026. The other half, a program that finds and
-proves large twin primes, is at <https://github.com/Neon-Sparks/kt-twin-prime-search>.
+proves large twin primes, is at <https://github.com/Neon-Sparks/kt-prime-search>.
 
 ## Results in short
 

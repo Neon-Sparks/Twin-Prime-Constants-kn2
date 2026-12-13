@@ -50,8 +50,8 @@
 The original project (repository "Prime-Rich-Quadratic-Twin-Generators") held two pieces of work: the search for
 the best k (this log's entries of 6 Dec) and a program that finds and proves large twin primes K·2^m ± 1. On the
 author's decision they now live apart. This repository holds the best-k research with its search software; the
-proving program and its research are in <https://github.com/Neon-Sparks/kt-twin-prime-search> (the original
-repository, renamed).
+proving program and its research are in <https://github.com/Neon-Sparks/kt-prime-search> (the original
+repository, renamed; on 13 Dec 2026 it took the name kt-prime-search, and the address here was updated).
 
 - Copied unchanged: the search and verification software (`software/`), the control page (`panel/`), the tests
   with their fixtures (`tests/`), the results of run 1 (`results/`), its logs (`logs/`), three figures, the

@@ -5,7 +5,7 @@
 *This paper reports the first half of a project whose first-release paper (7 December 2026) covered two subjects
 together. The project was split on 8 December 2026: this paper and its repository hold the research on the best
 multiplier k; the software that finds and proves large twin primes, and its paper, are in the companion repository
-<https://github.com/Neon-Sparks/kt-twin-prime-search>. The text below was written again from the project's records
+<https://github.com/Neon-Sparks/kt-prime-search>. The text below was written again from the project's records
 to stand alone. No result has changed since the first release.*
 
 ---
